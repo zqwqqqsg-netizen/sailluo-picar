@@ -1,0 +1,9 @@
+[Unit]
+Description=Picar face tracking and recognition
+After=network.target
+[Service]
+ExecStart=/home/pi/cvenv/bin/python /home/pi/face2.py
+Restart=always
+User=pi
+[Install]
+WantedBy=multi-user.target

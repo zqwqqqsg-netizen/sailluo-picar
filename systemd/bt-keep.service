@@ -1,0 +1,9 @@
+[Unit]
+Description=Keep Huawei BT speaker connected
+After=bluetooth.service
+[Service]
+ExecStart=/home/pi/btkeep.sh
+Restart=always
+User=pi
+[Install]
+WantedBy=multi-user.target

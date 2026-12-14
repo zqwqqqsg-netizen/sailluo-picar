@@ -1,0 +1,10 @@
+[Unit]
+Description=Picar voicebot wake word and chat
+After=network.target bluetooth.service
+[Service]
+ExecStart=/home/pi/cvenv/bin/python /home/pi/voicebot.py
+Restart=always
+RestartSec=3
+User=pi
+[Install]
+WantedBy=multi-user.target
